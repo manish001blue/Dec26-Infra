@@ -1,0 +1,13 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Sensitive variables
+#.tfvars
+!example.tfvars
+
+# Logs
+*.log
+crash.log
