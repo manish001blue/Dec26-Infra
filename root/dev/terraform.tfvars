@@ -4,6 +4,10 @@ rg_details={
         name="saurabh-rg-dev"
         location="japaneast"
     }
+      rg2={
+        name="rg-dev"
+        location="japaneast"
+    }
 }
 
 vnet_details={
